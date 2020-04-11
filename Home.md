@@ -30,7 +30,7 @@ Ok then we need different variables, how about:
 
 Looks good but there was a problem in another condition: Every game has exactly 4 players. 
 Using these variables it seems it is unable to do.
-Fortunately, there is a tricky way how to tie together both x and y variables using tricky linear inequations.
+Fortunately, there is a tricky way how to tie together both x and y variables using linear inequations.
 We need to force a few things: 
 
 `y[i, k] = 0    =>    x[i, j, k] = 0`
