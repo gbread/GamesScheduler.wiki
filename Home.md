@@ -39,4 +39,4 @@ We need to force a few things:
 
 `y[i, k] = 1 && y[j, k] = 1 => x[i, j, k] = 1`
 
-I was so lucky I figured out how to do it and made it kinda working.
+I was so lucky I figured out how to do it and made it kinda working. More details in the source code.
