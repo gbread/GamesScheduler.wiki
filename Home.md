@@ -33,10 +33,6 @@ Using these variables it seems it is unable to do.
 Fortunately, there is a tricky way how to tie together both x and y variables using linear inequations.
 We need to force a few things: 
 
-`y[i, k] = 0    =>    x[i, j, k] = 0`
-
-`x[i, j, k] = 1 => y[i, k] = 1`
-
-`y[i, k] = 1 && y[j, k] = 1 => x[i, j, k] = 1`
+`y[i, k] = 1 && y[j, k] = 1 <=> x[i, j, k] = 1`
 
 I was so lucky I figured out how to do it and made it kinda working. More details in the source code.
